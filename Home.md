@@ -1,11 +1,11 @@
 ## Liste du matériel nécessaire : 
 
-- Une carte Arduino Uno : [http://snootlab.com/arduino-genuino-fr/956-genuino-uno-fr.html]()
-- Une plaque de prototypage : [http://snootlab.com/breadboard/28-white-breadboard-170.html]()
-- Un bouton poussoir : [http://snootlab.com/composants/102-bouton-poussoir-12mm.html]()
-- Une résistance de 10k : [http://snootlab.com/composants/197-resistances-10-kohms-5-1-4w.html]()
+- Une carte Arduino Uno : [http://snootlab.com/arduino-genuino-fr/956-genuino-uno-fr.html](http://snootlab.com/arduino-genuino-fr/956-genuino-uno-fr.html)
+- Une plaque de prototypage : [http://snootlab.com/breadboard/28-white-breadboard-170.html](http://snootlab.com/breadboard/28-white-breadboard-170.html)
+- Un bouton poussoir : [http://snootlab.com/composants/102-bouton-poussoir-12mm.html](http://snootlab.com/composants/102-bouton-poussoir-12mm.html)
+- Une résistance de 10k : [http://snootlab.com/composants/197-resistances-10-kohms-5-1-4w.html](http://snootlab.com/composants/197-resistances-10-kohms-5-1-4w.html)
 - Une imprimante Thermique : [https://snootlab.com/adafruit/935-starter-kit-mini-imprimante-thermique-fr.html](https://snootlab.com/adafruit/935-starter-kit-mini-imprimante-thermique-fr.html)
-- Cordons M/M : [http://snootlab.com/cables/20-kit-10-cordons-6-m-m.html]()
+- Cordons M/M : [http://snootlab.com/cables/20-kit-10-cordons-6-m-m.html](http://snootlab.com/cables/20-kit-10-cordons-6-m-m.html)
 
 ## Plan de montage : 
 
