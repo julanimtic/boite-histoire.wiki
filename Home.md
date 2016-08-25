@@ -1,5 +1,3 @@
-
-
 ## Liste du matériel nécessaire : 
 
 - Une carte Arduino Uno : [http://snootlab.com/arduino-genuino-fr/956-genuino-uno-fr.html]()
