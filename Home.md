@@ -36,5 +36,5 @@ Vous pouvez utilisez la fonction rechercher et remplacer de votre éditeur de te
 
 ## Cadavre exquis 
 
-Pour utiliser le mode cadavre exquis, retirez les /* et */ du code des lignes 75 et 107. 
-Commentez la fonction histoire en ajoutant /* et */ aux lignes 34 et 68
+Pour utiliser le mode cadavre exquis, retirez les `/* `et `*/` du code des lignes 75 et 107. 
+Commentez la fonction histoire en ajoutant `/* `et `*/` aux lignes 34 et 68
