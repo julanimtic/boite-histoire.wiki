@@ -10,6 +10,8 @@
 ## Plan de montage : 
 
 
+![](http://blog.animtic.fr/content/circuit-boite-histoire.jpg)
+
 ## Modifier les histoires
 
 Le texte est à inclure dans la section void textes (ligne 32) du programme, voici une liste non exhaustive des codes à ajouter pour formater votre texte : 
