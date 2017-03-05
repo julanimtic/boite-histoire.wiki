@@ -10,7 +10,7 @@
 ## Plan de montage : 
 
 
-![](http://blog.animtic.fr/content/circuit-boite.jpg)
+![](http://blog.animtic.fr/content/circuitok.jpg)
 
 ## Modifier les histoires
 
